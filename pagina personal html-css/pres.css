@@ -1,0 +1,64 @@
+/* PORTAFOLIO - MATIAS HERRERA */
+
+body { background-color: #0d1b2e; font-family: Arial, sans-serif; color: #e0eaff; margin: 0; padding: 0; }
+
+/* HEADER */
+header { background-color: #0a1628; border-bottom: 3px solid #1e4080; text-align: center; padding: 30px; }
+header h1 { color: #7eb8f7; font-size: 36px; margin: 0; }
+
+/* NAV */
+nav { background-color: #112040; border-bottom: 2px solid #1e4080; }
+nav ul { list-style: none; margin: 0; padding: 10px 20px; }
+nav ul li { float: left; margin: 0; padding: 0; }
+nav ul li a { color: #a0c4f0; font-size: 15px; padding: 8px 20px; border-right: 1px solid #1e4080; }
+
+.clear-fix { clear: both; }
+
+/* MAIN */
+main { width: 900px; margin: 0 auto; padding: 20px 0; }
+
+/* SECCIONES */
+section { background-color: #112040; border: 1px solid #1e4080; margin: 20px 0; padding: 20px; }
+section h2 { color: #7eb8f7; font-size: 26px; border-bottom: 2px solid #1e4080; padding: 0 0 10px 0; margin: 0 0 20px 0; }
+section p { color: #b0c8e8; font-size: 15px; line-height: 24px; margin: 0 0 12px 0; }
+section ul { list-style: none; margin: 10px 0; padding: 0; }
+section ul li { color: #a0b8d8; font-size: 15px; padding: 7px 0; border-bottom: 1px solid #1a3060; line-height: 22px; }
+section ol { margin: 10px 0 10px 20px; padding: 0; }
+section ol li { color: #a0b8d8; font-size: 15px; padding: 5px 0; line-height: 22px; }
+
+/* BOTÓN */
+.boton { background-color: #1a4a8a; color: #e8f0ff; font-size: 14px; padding: 10px 22px; border: 1px solid #2a5aaa; margin: 6px 6px 6px 0; text-align: center; line-height: 20px; }
+
+/* INICIO */
+#inicio { text-align: center; }
+#inicio h2 { font-size: 32px; color: #c0d8ff; border-bottom: 0; margin: 0 0 14px 0; padding: 0; }
+#inicio p { font-size: 16px; margin: 0 0 10px 0; }
+
+/* SOBRE MÍ */
+.caja-certificado { background-color: #0d1b2e; border: 1px solid #1e4080; padding: 16px; margin: 14px 0; }
+.caja-certificado p { color: #7eb8f7; font-size: 15px; margin: 0 0 10px 0; }
+
+/* HABILIDADES */
+.columna { float: left; width: 390px; margin: 0 30px 0 0; }
+.columna h3 { color: #7eb8f7; font-size: 17px; border-bottom: 1px solid #1e4080; padding: 0 0 8px 0; margin: 0 0 12px 0; }
+
+/* PROYECTOS */
+.tarjeta { float: left; width: 370px; background-color: #0d1b2e; border: 1px solid #1e4080; margin: 0 20px 0 0; padding: 16px; }
+.tarjeta h3 { color: #c0d8ff; font-size: 17px; margin: 0 0 10px 0; }
+.tarjeta h4 { color: #7eb8f7; font-size: 13px; margin: 10px 0 6px 0; }
+.tarjeta p { color: #8a9fcc; font-size: 14px; line-height: 22px; margin: 0 0 10px 0; }
+.tarjeta ul { list-style: none; margin: 0 0 14px 0; padding: 0; }
+.tarjeta ul li { float: left; color: #7eb8f7; background-color: #112040; border: 1px solid #1e4080; font-size: 13px; padding: 4px 10px; margin: 0 6px 6px 0; line-height: 18px; }
+.etiqueta { background-color: #0a1628; color: #7eb8f7; font-size: 12px; padding: 4px 10px; border: 1px solid #1e4080; text-align: center; margin: 0 0 12px 0; line-height: 18px; }
+
+/* CONTACTO */
+.caja-contacto { float: left; width: 140px; background-color: #0d1b2e; border: 1px solid #1e4080; padding: 16px 8px; margin: 0 10px 10px 0; text-align: center; }
+.caja-contacto h3 { color: #7eb8f7; font-size: 13px; margin: 0 0 8px 0; }
+.caja-contacto a { color: #a0c4f0; font-size: 11px; line-height: 18px; }
+
+/* FOOTER */
+footer { background-color: #070f1c; border-top: 2px solid #1e4080; text-align: center; padding: 20px; }
+footer p { color: #445570; font-size: 13px; margin: 4px 0; line-height: 20px; }
+
+/* ENLACES */
+a { color: #7eb8f7; text-decoration: none; }
